@@ -85,7 +85,7 @@ Hasil tersebut menunjukkan bahwa accuracy saja tidak cukup untuk mengevaluasi mo
 1. Clone repository ini:
 
    ```bash
-   git clone https://github.com/USERNAME/Praktikum-Data-Mining-Evaluasi-Model-Klasifikasi.git
+   git clone https://github.com/Faizthahir/Praktikum-Data-Mining-Evaluasi-Model-Klasifikasi.git
    ```
 
 2. Masuk ke direktori repository:
